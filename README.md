@@ -17,15 +17,15 @@ In-memory cryptocurrency matching engine with price-time priority, multiple orde
 
 ```text
 matching_engine/
-|-- api/                  # FastAPI services
-|-- config/               # Runtime settings and logging config
-|-- data/                 # Runtime snapshots/trades (ignored by git)
-|-- logs/                 # Runtime logs (ignored by git)
-|-- scripts/              # Demo, benchmark, and client utilities
-|-- src/                  # Core matching engine implementation
-|-- tests/                # Unit tests
-|-- main.py               # Process launcher (REST + WS + autosave)
-`-- requirements.txt
+├── api/                  # FastAPI services
+├── config/               # Runtime settings and logging config
+├── data/                 # Runtime snapshots/trades (ignored by git)
+├── logs/                 # Runtime logs (ignored by git)
+├── scripts/              # Demo, benchmark, and client utilities
+├── src/                  # Core matching engine implementation
+├── tests/                # Unit tests
+├── main.py               # Process launcher (REST + WS + autosave)
+└── requirements.txt
 ```
 
 ## Requirements
